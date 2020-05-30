@@ -22,4 +22,21 @@ I think this may be a risk consistent with regulatory capture, or some other dis
 
 This means that the law enforcement liability insurance Architecture must include the Legislator Role, and oversight by the residents of the geography. I will add this to the architecture.
 
+* I love the idea but, sadly, I think it could discourage the good guys from wanting to become officers. It's a rather thankless profession stained by power hungry and racist scum. They may pay the price to fulfill their sad dreams while those who actually want to do good shy away because of the premium they'd have to pay.
+My 2 cents... those who want the weapons, power, and authority will pay the insurance.
+Those for whom it's not about the authority, the power, and the weapons - those in it to actually help the community - they may be less inclined.
 
+
+it's a legitimate requirement that the policy not discourage law abiding law enforcement officers. They would not incur additional cost if the salary compensated and the expense was tax deductible for professional purposes, similar to professional membership organization expenses of contractors.
+
+I'll do some numbers by government geographic boundary here shortly, but let's say indeed.com has a good salary numbers:
+
+https://www.indeed.com/.../law-enforcement-officer/salaries
+
+If you would currently make $41k as an officer in New Jersey, and your liability insurance is $100 per month, the forward looking salary might be $43k to compensate.
+
+Now, if your insurance application determines that you are a higher risk your liability insurance might be $1000 per month instead. You would need to have a salary of $53k to not take a hit to take home income. But effectively you would be making $31k - penalized for your behavior.
+
+If you have a documented history of abuse in a similar position, the premiums available to you would be pretty painful - $2,500 per month or above, at $3,500 you are working for free. Beyond that you are paying to work there.
+
+To your point, there needs to be an additional constraint against someone literally paying to have access to the Authority just to abuse it. So maybe additional stipulations of no claims in the last five years, additional auditing, removal of access to lethal force, etc.
